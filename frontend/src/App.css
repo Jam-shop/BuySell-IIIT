@@ -1,0 +1,412 @@
+@font-face {
+	font-family: 'Tiempos-fine-semibold';
+	src: url("./fonts/Tiempos/TestTiemposFine-Semibold-BF66457a50f016a.otf");
+}
+
+@font-face {
+	font-family: 'Tiempos-fine-mediumitalic';
+	src: url("./fonts/Tiempos/TestTiemposFine-RegularItalic-BF66457a50e36f9.otf");
+}
+
+@font-face {
+	font-family: 'Tiempos-fine-light';
+	src: url('./fonts/Tiempos/TestTiemposFine-Light-BF66457a5102792.otf');
+}
+
+@font-face {
+	font-family: 'Tiempos-fine-regular';
+	src: url('./fonts/Tiempos/TestTiemposFine-Regular-BF66457a50e8bc9.otf');
+}
+
+html {
+	background-color: rgb(151, 151, 238);
+	font-size: 2vh;
+}
+
+.landing_main {
+	margin-top: 10%;
+}
+
+.login_main {
+	margin-top: 10%;
+}
+
+.signup_main {
+	margin-top: 5%;
+}
+
+.profile_page,
+.add_item,
+.show_item {
+	margin: 5vh;
+}
+
+.landing_main .heading1,
+.login_main .heading1,
+.signup_main .heading1{
+	font-family: 'Tiempos-fine-semibold';
+	margin-top: 0vh;
+	margin-bottom: 0vh;
+	padding: 0%;
+	font-size: 10vh;
+	color: rgb(73, 4, 73);
+}
+
+.profile_page .heading1,
+.add_item .heading1,
+.show_item .heading1 {
+	font-family: 'Tiempos-fine-semibold';
+	margin-top: 0vh;
+	margin-bottom: 0vh;
+	padding: 0%;
+	font-size: 7vh;
+	color: rgb(73, 4, 73);
+}
+
+.navbar-center .heading1 {
+	font-family: 'Tiempos-fine-semibold';
+	margin-top: 0vh;
+	margin-bottom: 0vh;
+	padding: 0%;
+	font-size: 7vh;
+	color: rgb(73, 4, 73);
+}
+
+.landing_main .heading2{
+	font-family: 'Tiempos-fine-mediumitalic';
+	margin-top: 2vh;
+	padding: 0%;
+	font-size: 7.5vh;
+	color: rgb(69, 9, 124);
+	margin-bottom: 5vh;
+}
+
+.navbar-center .heading2 {
+	font-family: 'Tiempos-fine-mediumitalic';
+	margin-top: 2vh;
+	padding: 0%;
+	font-size: 4vh;
+	color: rgb(69, 9, 124);
+	margin-bottom: 5vh;
+}
+
+.major_button {
+	font-family: 'Tiempos-fine-light';
+	font-size: 3vh;
+	margin-top: 2vh;
+	height: 100px;
+	width: 500px;
+	color: rgb(39, 5, 70);
+	border-radius: 1vh;
+	border-style: dashed;
+	border-color: rgb(73, 4, 73);
+	background-color: rgb(151, 151, 238);
+	border-width: 0.5vh;
+	cursor: pointer;
+}
+
+.login_main .login_details {
+	margin-top: 10vh;
+	margin-bottom: 5vh;
+}
+
+.login_main .login_details input,
+.signup_main .signup_details input,
+.profile_page .profile_details input,
+.products_page center input,
+.otp_popup input,
+.add_item div input {
+	border: none;
+	border-bottom-color: rgba(73, 4, 73, 0.5);
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	outline: none;
+	background: none;
+	display: inline-block;
+	font-family: 'Tiempos-fine-light';
+	font-size: 3vh;
+	line-height: 1.5;
+	color: rgb(69, 9, 124);
+	text-align: inherit;
+	margin: 2vh;
+	width: 500px;
+}
+
+.login_main .login_details input:focus,
+.signup_main .signup_details input:focus,
+.profile_page .profile_details input:focus,
+.products_page center input:focus,
+.otp_popup input:focus,
+.add_item div input:focus {
+	border-bottom-color: rgb(73, 4, 73);
+}
+
+.login_main .login_details input::placeholder,
+.signup_main .signup_details input::placeholder,
+.products_page center input::placeholder,
+.otp_popup input::placeholder,
+.add_item div input::placeholder {
+	color: rgba(68, 9, 124, 0.5);
+}
+
+.signup_main .signup_details {
+	margin-top: 5vh;
+	margin-bottom: 5vh;
+}
+
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: white;
+	padding: 10px 20px;
+	top: 0%;
+	height: 10vh;
+}
+
+.navbar-left,
+.navbar-center,
+.navbar-right {
+	display: flex;
+	gap: 15px;
+}
+
+.nav-link {
+	font-family: 'Tiempos-fine-light';
+	text-decoration: none;
+	color: rgb(73, 4, 73);
+	font-size: 25px;
+	transition: color 0.3s ease;
+	padding-left: 2vw;
+	padding-right: 2vw;
+}
+
+.nav-link:hover {
+	color: rgb(190, 14, 190);
+}
+
+.profile_page .profile_details,
+.show_item .item_details {
+	font-family: 'Tiempos-fine-regular';
+	font-size: 3vh;
+	margin: 3vh;
+	color: rgb(34, 6, 59);
+}
+
+.profile_page .profile_details label{
+	color: rgb(34, 6, 59);
+}
+
+.profile_page .profile_details span,
+.profile_page .profile_details input {
+	color: rgb(54, 6, 59);
+}
+
+.show_item .item_details div {
+	margin: 2vh;
+}
+
+.show_item .item_details {
+	font-size: 4vh;
+}
+
+.show_item .item_details span {
+	color: rgb(54, 6, 59);
+	font-size: 4vh;
+}
+
+.show_item .item_details .seller_details {
+	font-size: 3vh;
+}
+
+.show_item .item_details .seller_details span {
+	font-size: 3vh;
+}
+
+.filters {
+	font-family: 'Tiempos-fine-regular';
+	font-size: 2vh;
+	color: rgb(73, 4, 73);
+	margin-left: 2vw;
+}
+
+.profile_page .edit_save_button,
+.filters .filter_button_checked,
+.close_transaction,
+.view_otp,
+.add_to_cart {
+	font-family: 'Tiempos-fine-light';
+	font-size: 2vh;
+	margin-top: 1vh;
+	margin-left: 1vw;
+	color: white;
+	border-width: 0.25vh;
+	border-radius: 0.5vh;
+	background-color: rgb(73, 4, 73);
+	cursor: pointer;
+	height: 4vh;
+	z-index: 2vh;
+}
+
+.filters .filter_button_unchecked {
+	font-family: 'Tiempos-fine-light';
+	font-size: 2vh;
+	margin-top: 1vh;
+	margin-left: 1vw;
+	color: black;
+	border-radius: 0.5vh;
+	border-color: rgb(73, 4, 73);
+	border-width: 0.25vh;
+	border-style:dashed;
+	background-color: rgb(151, 151, 238);
+	cursor: pointer;
+	height: 4vh;
+}
+
+.products {
+	padding: 5vw;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 20px;
+	box-sizing: border-box;
+}
+
+.products .product_details {
+	background-color: white;
+	height: 40vh;
+	width: 250px;
+	padding: 1%;
+	margin: 2vh;
+	border-radius: 2vh;
+	font-family: 'Tiempos-fine-regular';
+	font-size: 2vh;
+	cursor: pointer;
+	color:black;
+}
+
+.products .product_details .product_name {
+	font-size: 3vh;
+	color: rgb(34, 6, 59);
+}
+
+.products .product_details .product_vendor,
+.products .product_details .product_price,
+.products .product_details .transaction_otp {
+	color:rgb(43, 19, 63);
+}
+
+.orders_page_options {
+	display: flex;
+	width: 90vw;
+	margin-top: 5vh;
+}
+
+.orders_page_options .inactiveButton {
+	width: 30vw;
+	height: 5vh;
+	border-color: rgba(255, 255, 255, 0);
+	background-color: rgb(218, 195, 240);
+	font-family: 'Tiempos-fine-regular';
+	font-size: 2vh;
+	border-top-left-radius: 2vh;
+	border-top-right-radius: 2vh;
+	cursor: pointer;
+}
+
+.orders_page_options .activeButton {
+	width: 30vw;
+	height: 5vh;
+	border-color: rgba(255, 255, 255, 0);
+	border-bottom-color: rgb(100, 76, 189);
+	background-color: rgb(218, 195, 240);
+	font-family: 'Tiempos-fine-regular';
+	font-size: 2vh;
+	border-top-left-radius: 2vh;
+	border-top-right-radius: 2vh;
+	cursor: pointer;
+}
+
+.overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.3);
+	z-index: 500;
+}
+
+.otp_popup {
+	font-family: 'Tiempos-fine-regular';
+	font-size: 20px;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	position: fixed;
+	text-align: center;
+	height: 20vh;
+	width: 40vw;
+	color: rgb(39, 5, 70);
+	border-radius: 1vh;
+	border-style: dashed;
+	border-color: rgb(73, 4, 73);
+	background-color: white;
+	border-width: 0.5vh;
+	z-index: 1000;
+}
+
+.cart {
+	margin: 3vh;
+}
+
+.cart .cart_product_details {
+	background-color: white;
+	border-radius: 2vh;
+	border-style: dashed;
+	border-color: rgb(34, 6, 59);
+	height: 25vh;
+	width: 90vw;
+	margin: 3vh;
+	display: flex;
+}
+
+.cart .cart_product_details div {
+	margin: 2vw;
+}
+
+.cart .cart_product_details div img {
+	height: 90%;
+	margin-left: 3vh;
+	margin-top: 1vh;
+}
+
+.cart .cart_product_details div .cart_product_name {
+	font-family: 'Tiempos-fine-regular';
+	color: rgb(34, 6, 59);
+	font-size: 8vh;
+}
+
+.messages {
+	font-family: 'Tiempos-fine-regular';
+	color: rgb(39, 5, 70);
+	font-size: 3vh;
+}
+
+
+@media (max-width: 1200px){
+	.navbar-center .heading1 {
+		font-size: 5vh;
+	}
+	.navbar-center .heading2 {
+		font-size: 3vh;
+	}
+}
+
+@media (max-width: 1000px){
+	.navbar-center .heading1 {
+		font-size: 0vh;
+	}
+	.navbar-center .heading2 {
+		font-size: 0vh;
+	}
+}
